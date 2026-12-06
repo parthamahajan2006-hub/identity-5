@@ -375,7 +375,7 @@ export const LIFESTYLE_ITEMS: LifestyleItem[] = [
     title: 'Framing Everyday Stories & Visuals',
     memberCode: 'ID-04 • PRAJWAL',
     caption: 'Capturing campus moments, composition, and light beyond the code editor.',
-    image: '/assets/life-photography.svg',
+    image: '/assets/life-photography.jpg',
     span: 'tall',
   },
   {
@@ -384,7 +384,7 @@ export const LIFESTYLE_ITEMS: LifestyleItem[] = [
     title: 'Soundtracks for Deep Focus & Late-Night Builds',
     memberCode: 'ID-04 • PRAJWAL',
     caption: 'Music playlists that keep energy high during circuit simulations and web sprints.',
-    image: '/assets/life-music.svg',
+    image: '/assets/life-music.jpg',
     span: 'wide',
   },
   {
@@ -393,7 +393,7 @@ export const LIFESTYLE_ITEMS: LifestyleItem[] = [
     title: 'Track Sprints, Skating & Outdoor Games',
     memberCode: 'ID-01 • ID-03 • ID-05',
     caption: '1st place running, 3rd place skating, and team sports that build discipline.',
-    image: '/assets/life-sports.svg',
+    image: '/assets/life-sports.jpg',
     span: 'square',
   },
   {
