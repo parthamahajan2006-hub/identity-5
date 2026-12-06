@@ -89,6 +89,8 @@ export const STUDENTS: StudentProfile[] = [
     role: 'VLSI, IoT & AI Web Developer',
     accentHex: '#38BDF8',
     avatar: '/assets/student-1.png',
+    linkedinUrl:
+      'https://www.linkedin.com/in/parth-mahajan-10514938a?utm_source=share_via&utm_content=profile&utm_medium=member_android',
     shortIntro:
       'I am Premanand Mahajan, an aspiring technology professional with a keen interest in VLSI, semiconductor technology, IoT, and web development. Passionate about innovation and problem-solving, I aim to develop intelligent AI-driven solutions and build impactful technologies.',
     interests: [
