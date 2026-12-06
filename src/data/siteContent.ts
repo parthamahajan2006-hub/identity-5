@@ -120,16 +120,17 @@ export const STUDENTS: StudentProfile[] = [
     projects: [
       {
         id: 'proj-01-a',
-        title: 'GUARDIAN – IoT-Based Smart Helmet',
+        title: 'Sanrakshan — IoT Smart Helmet & Telemetry System',
         category: 'Technical',
         status: 'Academic Demo',
         description:
-          'Developed an IoT-based smart helmet concept focused on improving rider safety through smart technology.',
-        techStack: ['Internet of Things (IoT)', 'Smart Sensors', 'Rider Safety Concept'],
+          'An ESP32-based rider safety system integrating helmet-mounted MPU and IR sensors with BLE, live GPS tracking, and an automated SOS Android and web dashboard.',
+        techStack: ['Embedded Systems / IoT & Mobile', 'ESP32', 'BLE & GPS', 'Android / Web UI'],
         image: '/assets/placeholder-project-1.svg',
         highlights: [
-          'IoT-based smart helmet concept focused on improving rider safety through smart technology',
-          'Built on analytical problem-solving and Smart India Hackathon (SIH) teamwork experience',
+          'Category: Embedded Systems / IoT & Mobile',
+          'Helmet-mounted MPU and IR sensors integrated with ESP32',
+          'Live GPS tracking, BLE connectivity, and automated SOS Android and web dashboard',
         ],
       },
     ],
