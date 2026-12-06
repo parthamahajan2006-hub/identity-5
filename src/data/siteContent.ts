@@ -244,7 +244,7 @@ export const STUDENTS: StudentProfile[] = [
     accentHex: '#A855F7',
     avatar: '/assets/student-4.jpg',
     shortIntro:
-      '[EDIT: Add full bio for Prajwal Mukkawar — passionate about Python programming, electronics & embedded systems, and AI.]',
+      'I am Prajwal Mukkawar, a student exploring Python programming, basic electronics, embedded systems, and emerging AI technologies—combining practical software skills with campus-focused problem solving.',
     interests: [
       'Python Programming and Software Development',
       'Electronics and Embedded Systems',
@@ -264,8 +264,9 @@ export const STUDENTS: StudentProfile[] = [
       'Developed a College Resource Sharing Hub website to help students borrow, buy, sell, and rent academic and electronic products.',
     ],
     ambition:
-      '[EDIT: Personal ambition statement for Prajwal Mukkawar.]',
-    digitalHabit: '[EDIT: Everyday digital habit for Prajwal Mukkawar.]',
+      'To grow my skills in Python, embedded systems, and AI to build practical software and campus platforms that make learning and everyday student life easier.',
+    digitalHabit:
+      'Balances daily coding practice in Python with exploring electronics concepts, photography edits, and music playlists.',
     projects: [
       {
         id: 'proj-04-a',
