@@ -1,0 +1,521 @@
+/**
+ * ============================================================================
+ * IDENTITY 5.0 — CENTRALIZED CONTENT CONFIGURATION
+ * ============================================================================
+ * Edit this single file to update all 5 student profiles, projects, hobbies,
+ * ambitions, and academic metadata across the entire website.
+ *
+ * Replace any "[EDIT ...]" placeholder with your actual team information.
+ * To use real photos, place them in `public/assets/` and update `avatar` or
+ * `image` paths (e.g., "/assets/student-1.jpg").
+ * ============================================================================
+ */
+
+export interface StudentProject {
+  id: string;
+  title: string;
+  category: 'Academic' | 'Technical' | 'Creative';
+  status: 'Concept / Placeholder' | 'In Progress' | 'Academic Demo';
+  description: string;
+  techStack: string[];
+  image: string;
+  highlights: string[];
+}
+
+export interface StudentProfile {
+  id: string;
+  code: string;
+  name: string;
+  role: string;
+  accentHex: string;
+  avatar: string;
+  shortIntro: string;
+  interests: string[];
+  skills: string[];
+  hobbies: string[];
+  achievements: string[];
+  ambition: string;
+  digitalHabit: string;
+  projects: StudentProject[];
+}
+
+export interface LifestyleItem {
+  id: string;
+  category: 'Hobbies' | 'Sports' | 'Photography' | 'Music' | 'Gaming' | 'Reading' | 'Creativity';
+  title: string;
+  memberCode: string;
+  caption: string;
+  image: string;
+  span: 'tall' | 'wide' | 'square';
+}
+
+export interface TechTopicContent {
+  id: 'cloud' | 'iot' | 'ai';
+  badge: string;
+  title: string;
+  subtitle: string;
+  simpleExplanation: string;
+  realWorldScenario: string;
+  everydayExamples: string[];
+  benefits: string[];
+  challenges: string[];
+  howStudentsUseIt: string[];
+}
+
+export const SITE_META = {
+  brandName: 'IDENTITY 5.0',
+  projectTitle: 'MY DIGITAL PRESENCE',
+  tagline: 'THE HUMAN BEHIND THE DIGITAL WORLD.',
+  subTagline: 'Five identities. Infinite possibilities.',
+  heroHeading: 'WE EXIST IN TWO WORLDS.',
+  heroSubheading:
+    'One is the world we live in. The other is the digital world we create.',
+  futureHeading:
+    'THE FUTURE IS NOT SOMETHING WE WAIT FOR. IT IS SOMETHING WE BUILD.',
+  academicInfo: {
+    course: '[EDIT: Course / Subject Name — e.g., Digital Presence & Emerging Tech]',
+    institution: '[EDIT: College / University Name]',
+    semester: '[EDIT: Semester / Academic Year]',
+    teamLabel: 'Created by a team of five students.',
+  },
+};
+
+export const STUDENTS: StudentProfile[] = [
+  {
+    id: 'member-01',
+    code: 'ID-01',
+    name: '[EDIT: Student 01 Name]',
+    role: '[EDIT: Role — e.g., Systems & Cloud Explorer]',
+    accentHex: '#38BDF8',
+    avatar: '/assets/placeholder-member-1.svg',
+    shortIntro:
+      '[EDIT: Short personal introduction for Student 01. Describe who you are, what excites you about technology, and your perspective on digital life.]',
+    interests: [
+      '[EDIT: Interest 1 — e.g., Cloud Architecture]',
+      '[EDIT: Interest 2 — e.g., Minimalist UI]',
+      '[EDIT: Interest 3 — e.g., Digital Photography]',
+    ],
+    skills: [
+      '[EDIT: Skill 1 — e.g., Web Fundamentals]',
+      '[EDIT: Skill 2 — e.g., Cloud Storage Workflows]',
+      '[EDIT: Skill 3 — e.g., Problem Solving]',
+      '[EDIT: Skill 4 — e.g., Presentation Design]',
+    ],
+    hobbies: [
+      '[EDIT: Hobby 1 — e.g., Street Photography]',
+      '[EDIT: Hobby 2 — e.g., Cycling]',
+      '[EDIT: Hobby 3 — e.g., Lo-Fi Music]',
+    ],
+    achievements: [
+      '[EDIT: Achievement / Milestone Placeholder — e.g., Completed semester group module]',
+      '[EDIT: Achievement Placeholder — e.g., Participated in college tech workshop]',
+    ],
+    ambition:
+      '[EDIT: Student 01 Future Ambition — e.g., To design resilient cloud-powered tools that simplify everyday student collaboration.]',
+    digitalHabit: 'Starts every morning syncing study notes across laptop and phone via cloud.',
+    projects: [
+      {
+        id: 'proj-01-a',
+        title: '[EDIT: Project 01 Title — Cloud Study Hub]',
+        category: 'Academic',
+        status: 'Concept / Placeholder',
+        description:
+          '[EDIT: Placeholder description. Replace with your actual academic or personal project details and what problem it explores.]',
+        techStack: ['Cloud Storage', 'Collaborative Docs', 'Web UI'],
+        image: '/assets/placeholder-project-1.svg',
+        highlights: [
+          '[EDIT: Key feature or learning outcome 1]',
+          '[EDIT: Key feature or learning outcome 2]',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'member-02',
+    code: 'ID-02',
+    name: '[EDIT: Student 02 Name]',
+    role: '[EDIT: Role — e.g., IoT & Smart Environments]',
+    accentHex: '#C4F82A',
+    avatar: '/assets/placeholder-member-2.svg',
+    shortIntro:
+      '[EDIT: Short personal introduction for Student 02. Share how you connect physical spaces, sensors, and everyday convenience.]',
+    interests: [
+      '[EDIT: Interest 1 — e.g., Smart Home Tech]',
+      '[EDIT: Interest 2 — e.g., Wearables]',
+      '[EDIT: Interest 3 — e.g., Sustainable Energy]',
+    ],
+    skills: [
+      '[EDIT: Skill 1 — e.g., IoT Prototyping Concepts]',
+      '[EDIT: Skill 2 — e.g., Data Visualization]',
+      '[EDIT: Skill 3 — e.g., Hardware Curiosity]',
+      '[EDIT: Skill 4 — e.g., Team Coordination]',
+    ],
+    hobbies: [
+      '[EDIT: Hobby 1 — e.g., Badminton / Sports]',
+      '[EDIT: Hobby 2 — e.g., Strategy Gaming]',
+      '[EDIT: Hobby 3 — e.g., Tinkering with Gadgets]',
+    ],
+    achievements: [
+      '[EDIT: Achievement Placeholder — e.g., Built simulated smart-room dashboard concept]',
+      '[EDIT: Achievement Placeholder — e.g., Active member of college tech club]',
+    ],
+    ambition:
+      '[EDIT: Student 02 Future Ambition — e.g., To bridge physical objects and intelligent software for greener, safer homes.]',
+    digitalHabit: 'Tracks daily step goals and sleep quality through a connected smartwatch.',
+    projects: [
+      {
+        id: 'proj-02-a',
+        title: '[EDIT: Project 02 Title — Smart Dorm Concept]',
+        category: 'Technical',
+        status: 'Academic Demo',
+        description:
+          '[EDIT: Placeholder description. Replace with your actual IoT or technical exploration project.]',
+        techStack: ['IoT Simulation', 'Sensor Logic', 'Dashboard UI'],
+        image: '/assets/placeholder-project-2.svg',
+        highlights: [
+          '[EDIT: Key feature or learning outcome 1]',
+          '[EDIT: Key feature or learning outcome 2]',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'member-03',
+    code: 'ID-03',
+    name: '[EDIT: Student 03 Name]',
+    role: '[EDIT: Role — e.g., AI & Human Productivity]',
+    accentHex: '#2563EB',
+    avatar: '/assets/placeholder-member-3.svg',
+    shortIntro:
+      '[EDIT: Short personal introduction for Student 03. Explain your curiosity around artificial intelligence, learning tools, and creative workflows.]',
+    interests: [
+      '[EDIT: Interest 1 — e.g., Applied AI Tools]',
+      '[EDIT: Interest 2 — e.g., Digital Storytelling]',
+      '[EDIT: Interest 3 — e.g., Cognitive Science]',
+    ],
+    skills: [
+      '[EDIT: Skill 1 — e.g., Prompt & Research Workflows]',
+      '[EDIT: Skill 2 — e.g., Content Curation]',
+      '[EDIT: Skill 3 — e.g., Critical Thinking]',
+      '[EDIT: Skill 4 — e.g., Technical Writing]',
+    ],
+    hobbies: [
+      '[EDIT: Hobby 1 — e.g., Reading Sci-Fi & Non-Fiction]',
+      '[EDIT: Hobby 2 — e.g., Podcasting / Audio]',
+      '[EDIT: Hobby 3 — e.g., Sketching]',
+    ],
+    achievements: [
+      '[EDIT: Achievement Placeholder — e.g., Researched AI study workflows for group project]',
+      '[EDIT: Achievement Placeholder — e.g., Designed team presentation outline]',
+    ],
+    ambition:
+      '[EDIT: Student 03 Future Ambition — e.g., To use AI ethically as a creative amplifier that makes complex knowledge accessible to everyone.]',
+    digitalHabit: 'Uses AI translation and summarization tools to break down dense lecture papers.',
+    projects: [
+      {
+        id: 'proj-03-a',
+        title: '[EDIT: Project 03 Title — Study Copilot Study]',
+        category: 'Academic',
+        status: 'In Progress',
+        description:
+          '[EDIT: Placeholder description. Replace with your actual AI or research project details.]',
+        techStack: ['AI Workflows', 'Knowledge Mapping', 'UX Research'],
+        image: '/assets/placeholder-project-3.svg',
+        highlights: [
+          '[EDIT: Key feature or learning outcome 1]',
+          '[EDIT: Key feature or learning outcome 2]',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'member-04',
+    code: 'ID-04',
+    name: '[EDIT: Student 04 Name]',
+    role: '[EDIT: Role — e.g., Visual & Creative Direction]',
+    accentHex: '#A855F7',
+    avatar: '/assets/placeholder-member-4.svg',
+    shortIntro:
+      '[EDIT: Short personal introduction for Student 04. Describe your creative eye, design sensibilities, and life outside the screen.]',
+    interests: [
+      '[EDIT: Interest 1 — e.g., Editorial Design]',
+      '[EDIT: Interest 2 — e.g., Motion Graphics]',
+      '[EDIT: Interest 3 — e.g., Contemporary Art]',
+    ],
+    skills: [
+      '[EDIT: Skill 1 — e.g., Visual Composition]',
+      '[EDIT: Skill 2 — e.g., Color & Typography]',
+      '[EDIT: Skill 3 — e.g., Photo Editing]',
+      '[EDIT: Skill 4 — e.g., Storyboarding]',
+    ],
+    hobbies: [
+      '[EDIT: Hobby 1 — e.g., Portrait & Urban Photography]',
+      '[EDIT: Hobby 2 — e.g., Guitar / Music Production]',
+      '[EDIT: Hobby 3 — e.g., Journaling]',
+    ],
+    achievements: [
+      '[EDIT: Achievement Placeholder — e.g., Curated visual direction for IDENTITY 5.0]',
+      '[EDIT: Achievement Placeholder — e.g., Created digital poster series]',
+    ],
+    ambition:
+      '[EDIT: Student 04 Future Ambition — e.g., To craft digital experiences that feel unmistakably human, emotional, and timeless.]',
+    digitalHabit: 'Collects visual references and typography inspiration in shared cloud moodboards.',
+    projects: [
+      {
+        id: 'proj-04-a',
+        title: '[EDIT: Project 04 Title — Visual Identity System]',
+        category: 'Creative',
+        status: 'In Progress',
+        description:
+          '[EDIT: Placeholder description. Replace with your actual design, photography, or creative project.]',
+        techStack: ['Editorial Grid', 'Art Direction', 'Digital Media'],
+        image: '/assets/placeholder-project-4.svg',
+        highlights: [
+          '[EDIT: Key feature or learning outcome 1]',
+          '[EDIT: Key feature or learning outcome 2]',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'member-05',
+    code: 'ID-05',
+    name: '[EDIT: Student 05 Name]',
+    role: '[EDIT: Role — e.g., Full-Stack & Interactive Media]',
+    accentHex: '#10B981',
+    avatar: '/assets/placeholder-member-5.svg',
+    shortIntro:
+      '[EDIT: Short personal introduction for Student 05. Highlight how you bring ideas to life through code, interactivity, and teamwork.]',
+    interests: [
+      '[EDIT: Interest 1 — e.g., Interactive Web]',
+      '[EDIT: Interest 2 — e.g., Game Mechanics]',
+      '[EDIT: Interest 3 — e.g., Open Learning]',
+    ],
+    skills: [
+      '[EDIT: Skill 1 — e.g., Frontend Prototyping]',
+      '[EDIT: Skill 2 — e.g., Responsive Layouts]',
+      '[EDIT: Skill 3 — e.g., Debugging & Testing]',
+      '[EDIT: Skill 4 — e.g., Collaboration]',
+    ],
+    hobbies: [
+      '[EDIT: Hobby 1 — e.g., Competitive Gaming]',
+      '[EDIT: Hobby 2 — e.g., Basketball / Running]',
+      '[EDIT: Hobby 3 — e.g., Sci-Fi Cinema]',
+    ],
+    achievements: [
+      '[EDIT: Achievement Placeholder — e.g., Integrated interactive components for group showcase]',
+      '[EDIT: Achievement Placeholder — e.g., Completed foundational coding exercises]',
+    ],
+    ambition:
+      '[EDIT: Student 05 Future Ambition — e.g., To build fast, accessible, and joyful web software that connects communities globally.]',
+    digitalHabit: 'Collaborates in real time with teammates using cloud repositories and live previews.',
+    projects: [
+      {
+        id: 'proj-05-a',
+        title: '[EDIT: Project 05 Title — Interactive Portfolio Engine]',
+        category: 'Technical',
+        status: 'Academic Demo',
+        description:
+          '[EDIT: Placeholder description. Replace with your actual coding or interactive media project.]',
+        techStack: ['React', 'TypeScript', 'Motion Design'],
+        image: '/assets/placeholder-project-5.svg',
+        highlights: [
+          '[EDIT: Key feature or learning outcome 1]',
+          '[EDIT: Key feature or learning outcome 2]',
+        ],
+      },
+    ],
+  },
+];
+
+export const LIFESTYLE_ITEMS: LifestyleItem[] = [
+  {
+    id: 'life-1',
+    category: 'Photography',
+    title: '[EDIT: Golden Hour & Urban Geometry]',
+    memberCode: 'ID-01 & ID-04',
+    caption: '[EDIT: Replace with your team photography notes or actual camera shots.]',
+    image: '/assets/placeholder-life-1.svg',
+    span: 'tall',
+  },
+  {
+    id: 'life-2',
+    category: 'Music',
+    title: '[EDIT: Late-Night Study Playlists & Beats]',
+    memberCode: 'ID-04',
+    caption: '[EDIT: Soundtracks that fuel our coding and design sessions.]',
+    image: '/assets/placeholder-life-2.svg',
+    span: 'wide',
+  },
+  {
+    id: 'life-3',
+    category: 'Sports',
+    title: '[EDIT: Campus Courts & Morning Runs]',
+    memberCode: 'ID-02 & ID-05',
+    caption: '[EDIT: Staying active offline to stay sharp online.]',
+    image: '/assets/placeholder-life-3.svg',
+    span: 'square',
+  },
+  {
+    id: 'life-4',
+    category: 'Gaming',
+    title: '[EDIT: Co-Op Strategy & Digital Worlds]',
+    memberCode: 'ID-02 & ID-05',
+    caption: '[EDIT: Where teamwork, reflexes, and storytelling intersect.]',
+    image: '/assets/placeholder-life-4.svg',
+    span: 'square',
+  },
+  {
+    id: 'life-5',
+    category: 'Reading',
+    title: '[EDIT: Design Essays, Sci-Fi & Tech]',
+    memberCode: 'ID-03',
+    caption: '[EDIT: Books and articles shaping how we think about the future.]',
+    image: '/assets/placeholder-life-5.svg',
+    span: 'wide',
+  },
+  {
+    id: 'life-6',
+    category: 'Creativity',
+    title: '[EDIT: Sketchbooks & Analog Ideas]',
+    memberCode: 'ALL 5',
+    caption: '[EDIT: Every digital project starts as ink on paper.]',
+    image: '/assets/placeholder-life-6.svg',
+    span: 'square',
+  },
+];
+
+export const TECH_TOPICS: Record<'cloud' | 'iot' | 'ai', TechTopicContent> = {
+  cloud: {
+    id: 'cloud',
+    badge: '01 // CLOUD COMPUTING — OUR DIGITAL WORLD',
+    title: 'Always-On Access Across Every Device',
+    subtitle: 'How remote servers power storage, collaboration, streaming, and learning.',
+    simpleExplanation:
+      'Cloud computing means storing files and running software on remote servers accessed over the internet instead of relying only on a single device’s hard drive.',
+    realWorldScenario:
+      'Imagine creating a college presentation on your laptop, saving it to Google Drive, and continuing to edit it from your phone on the bus.',
+    everydayExamples: [
+      'Online storage & automatic backups (Google Drive, iCloud, OneDrive)',
+      'Real-time document collaboration with classmates in Google Docs or Slides',
+      'Streaming music and movies (Spotify, Netflix, YouTube) without downloading gigabytes',
+      'Online learning platforms (LMS, recorded lectures, shared assignment folders)',
+    ],
+    benefits: [
+      'Access your work anytime from laptop, tablet, or smartphone',
+      'Automatic version history protects against accidental file loss',
+      'Instant teamwork without emailing file attachments back and forth',
+    ],
+    challenges: [
+      'Requires a reliable internet connection for live syncing',
+      'Privacy and account security depend on strong passwords and 2FA',
+      'Free storage tiers can fill up quickly with high-res media',
+    ],
+    howStudentsUseIt: [
+      'Co-editing group project slides simultaneously before class deadlines',
+      'Backing up notes, PDFs, and code repositories across devices',
+      'Submitting assignments and attending virtual study rooms from anywhere',
+    ],
+  },
+  iot: {
+    id: 'iot',
+    badge: '02 // INTERNET OF THINGS — WHEN OBJECTS BECOME SMART',
+    title: 'Everyday Objects Connected to Intelligence',
+    subtitle: 'Sensors, wearables, and smart home systems working quietly in the background.',
+    simpleExplanation:
+      'The Internet of Things (IoT) connects everyday physical objects—like watches, lights, thermostats, and cameras—to the internet so they can sense data and respond automatically.',
+    realWorldScenario:
+      'Your smartwatch tracks your heart rate during a run, while your smart home adjusts room lighting and climate before you walk through the door.',
+    everydayExamples: [
+      'Smartwatches & fitness bands tracking steps, sleep, and heart rate',
+      'Smart lighting bulbs controlled by schedules or voice commands',
+      'Connected appliances, smart fans, and automated climate control',
+      'Smart security cameras and doorbells sending mobile alerts',
+    ],
+    benefits: [
+      'Saves energy through automated schedules and occupancy sensors',
+      'Improves personal health awareness via continuous fitness tracking',
+      'Adds convenience and home security monitoring from anywhere',
+    ],
+    challenges: [
+      'Connected devices must be kept updated to prevent security vulnerabilities',
+      'Incompatible ecosystems can make setup confusing across brands',
+      'Continuous sensor data raises important privacy questions',
+    ],
+    howStudentsUseIt: [
+      'Using smartwatches for focus timers, alarms, and daily fitness goals',
+      'Automating desk lighting for late-night study vs. daytime reading',
+      'Learning how sensors and microcontrollers bridge software and hardware',
+    ],
+  },
+  ai: {
+    id: 'ai',
+    badge: '03 // ARTIFICIAL INTELLIGENCE — THE INTELLIGENCE AROUND US',
+    title: 'Software That Understands, Assists, and Adapts',
+    subtitle: 'From personalized feeds and instant translation to interactive study support.',
+    simpleExplanation:
+      'Artificial Intelligence (AI) refers to computer systems trained to recognize patterns, understand language, make recommendations, and assist humans with complex tasks.',
+    realWorldScenario:
+      'AI helps us understand difficult topics, organize notes, generate ideas, and improve our productivity—while human judgment stays in charge.',
+    everydayExamples: [
+      'Personalized recommendations on YouTube, Spotify, and learning apps',
+      'Voice assistants setting reminders and answering quick questions',
+      'Instant language translation for reading international articles',
+      'AI image generation, smart photo search, and grammar/writing assistants',
+    ],
+    benefits: [
+      'Breaks down complex concepts into simpler, step-by-step explanations',
+      'Speeds up brainstorming, note organization, and study scheduling',
+      'Removes language barriers through real-time translation',
+    ],
+    challenges: [
+      'AI can make confident mistakes ("hallucinations") — facts must be verified',
+      'Over-reliance can weaken independent critical thinking if misused',
+      'Academic integrity requires transparent, ethical use of AI tools',
+    ],
+    howStudentsUseIt: [
+      'Summarizing long readings and creating practice quiz questions',
+      'Debugging code errors and exploring alternative explanations',
+      'Organizing project outlines and polishing presentation clarity',
+    ],
+  },
+};
+
+export const FOOTPRINT_CHAIN = [
+  {
+    id: 'personality',
+    step: '01',
+    label: 'PERSONALITY',
+    detail: 'Curiosity, empathy, and individual perspectives from five unique students.',
+  },
+  {
+    id: 'interests',
+    step: '02',
+    label: 'INTERESTS',
+    detail: 'Design, smart systems, music, photography, gaming, and storytelling.',
+  },
+  {
+    id: 'skills',
+    step: '03',
+    label: 'SKILLS',
+    detail: 'Web fundamentals, visual composition, research, and collaborative workflows.',
+  },
+  {
+    id: 'projects',
+    step: '04',
+    label: 'PROJECTS',
+    detail: 'Academic prototypes, creative experiments, and team-built digital artifacts.',
+  },
+  {
+    id: 'technology',
+    step: '05',
+    label: 'TECHNOLOGY',
+    detail: 'Cloud Computing, Internet of Things (IoT), and Artificial Intelligence (AI).',
+  },
+  {
+    id: 'future',
+    step: '06',
+    label: 'FUTURE',
+    detail: 'Building ethical, human-centered digital worlds that empower everyday life.',
+  },
+];
