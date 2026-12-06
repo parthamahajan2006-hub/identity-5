@@ -74,9 +74,9 @@ export const SITE_META = {
   futureHeading:
     'THE FUTURE IS NOT SOMETHING WE WAIT FOR. IT IS SOMETHING WE BUILD.',
   academicInfo: {
-    course: '[EDIT: Course / Subject Name — e.g., Digital Presence & Emerging Tech]',
-    institution: '[EDIT: College / University Name]',
-    semester: '[EDIT: Semester / Academic Year]',
+    course: 'Electronics and Communication Engineering (ECE) — Division A',
+    institution: 'Zeal College of Engineering and Research, Pune',
+    semester: 'Academic Year 2026–27',
     teamLabel: 'Created by a team of five students.',
   },
 };
@@ -287,48 +287,81 @@ export const STUDENTS: StudentProfile[] = [
   {
     id: 'member-05',
     code: 'ID-05',
-    name: '[EDIT: Student 05 Name]',
-    role: '[EDIT: Role — e.g., Full-Stack & Interactive Media]',
+    name: 'Sarthak Mane',
+    role: 'ECE • Embedded C, 8051 & DSA Builder',
     accentHex: '#10B981',
-    avatar: '/assets/placeholder-member-5.svg',
+    avatar: '/assets/student-5.png',
     shortIntro:
-      '[EDIT: Short personal introduction for Student 05. Highlight how you bring ideas to life through code, interactivity, and teamwork.]',
+      'I am Sarthak Mane (ZPRN: 125UEC1158, Roll No: EC2135), an Electronics and Communication Engineering (Division A) student at Zeal College of Engineering and Research, Pune. Passionate about 8051 microcontrollers, Embedded C, Data Structures in C, digital electronics, IoT, and AI-powered web systems.',
     interests: [
-      '[EDIT: Interest 1 — e.g., Interactive Web]',
-      '[EDIT: Interest 2 — e.g., Game Mechanics]',
-      '[EDIT: Interest 3 — e.g., Open Learning]',
+      '8051 Microcontroller Systems and Embedded C Programming',
+      'Data Structures and Algorithms in C',
+      'Digital Electronics and Circuit Simulation (Proteus & Cirkit Designer)',
+      'VLSI Design, Semiconductor Technology, AI & Web Development',
     ],
     skills: [
-      '[EDIT: Skill 1 — e.g., Frontend Prototyping]',
-      '[EDIT: Skill 2 — e.g., Responsive Layouts]',
-      '[EDIT: Skill 3 — e.g., Debugging & Testing]',
-      '[EDIT: Skill 4 — e.g., Collaboration]',
+      'Embedded C & 8051 Simulation (Proteus, Cirkit Designer)',
+      'C Programming & DSA (Linked Lists, Stacks, Queues, BST)',
+      'Digital Electronics & Breadboard Circuit Implementation',
+      'Internet of Things (IoT) & Web Development',
+      'Problem-Solving & Technical Research',
     ],
     hobbies: [
-      '[EDIT: Hobby 1 — e.g., Competitive Gaming]',
-      '[EDIT: Hobby 2 — e.g., Basketball / Running]',
-      '[EDIT: Hobby 3 — e.g., Sci-Fi Cinema]',
+      'Playing and Following Sports',
+      'Gaming',
+      'Reading Books and Exploring New Ideas',
     ],
     achievements: [
-      '[EDIT: Achievement Placeholder — e.g., Integrated interactive components for group showcase]',
-      '[EDIT: Achievement Placeholder — e.g., Completed foundational coding exercises]',
+      'Participated in the Smart India Hackathon (SIH), gaining exposure to innovation, teamwork, and real-world problem-solving.',
+      'Selected in 2026 as an Internshala Student Partner (ISP) representing Zeal College of Engineering and Research.',
+      'Qualified for the essay writing round of Viksit Bharat Young Leaders Dialogue (VBYLD) 2027 via MY Bharat Portal.',
+      'Demonstrated continuous learning in emerging technologies, AI innovations, and semiconductor advancements.',
     ],
     ambition:
-      '[EDIT: Student 05 Future Ambition — e.g., To build fast, accessible, and joyful web software that connects communities globally.]',
-    digitalHabit: 'Collaborates in real time with teammates using cloud repositories and live previews.',
+      'To design and develop innovative websites and intelligent AI agents inspired by JARVIS, combining web technologies and artificial intelligence to create smart, user-friendly solutions.',
+    digitalHabit:
+      'Stays updated with technology trends while managing and hosting C programming source files and coursework repositories on GitHub.',
     projects: [
       {
         id: 'proj-05-a',
-        title: '[EDIT: Project 05 Title — Interactive Portfolio Engine]',
+        title: '8051 Automatic Railway Crossing Gate Controller',
         category: 'Technical',
         status: 'Academic Demo',
         description:
-          '[EDIT: Placeholder description. Replace with your actual coding or interactive media project.]',
-        techStack: ['React', 'TypeScript', 'Motion Design'],
+          'Built and simulated in Proteus using an 8-step half-stepping stepper motor, ULN2003A driver, LEDs, and audio/buzzer alert system, along with an individual case study report.',
+        techStack: ['8051 Microcontroller', 'Embedded C', 'Proteus', 'ULN2003A'],
         image: '/assets/placeholder-project-5.svg',
         highlights: [
-          '[EDIT: Key feature or learning outcome 1]',
-          '[EDIT: Key feature or learning outcome 2]',
+          '8-step half-stepping stepper motor control with ULN2003A driver',
+          'Integrated LEDs, buzzer alert system, and documented case study report',
+        ],
+      },
+      {
+        id: 'proj-05-b',
+        title: '"Cross Me" Game Challenge & BST Student Record System in C',
+        category: 'Academic',
+        status: 'Academic Demo',
+        description:
+          'Implemented "Cross Me" using stack and queue data structures in C (GitHub-hosted), plus a Binary Search Tree Student Record Management System with algorithm, pseudocode, and academic poster.',
+        techStack: ['C Programming', 'Stacks & Queues', 'Binary Search Tree', 'GitHub'],
+        image: '/assets/placeholder-project-5.svg',
+        highlights: [
+          'Stack & Queue implementation for DSA Activity 4 ("Cross Me" Game)',
+          'Binary Search Tree algorithm, pseudocode, and poster for DSA Activity 5',
+        ],
+      },
+      {
+        id: 'proj-05-c',
+        title: 'Autonomous Health Pod, Smart Street Lighting & GUARDIAN',
+        category: 'Technical',
+        status: 'Concept / Placeholder',
+        description:
+          'Urban healthcare infrastructure concept ("Fund My Crazy 2026"), IoT smart street lighting simulation, sequential logic breadboard circuits, and GUARDIAN IoT-based smart helmet safety concept.',
+        techStack: ['IoT Simulation', 'Digital Logic ICs', 'Cirkit Designer', 'Breadboard'],
+        image: '/assets/placeholder-project-5.svg',
+        highlights: [
+          'Autonomous Neighborhood Health Pod concept for Fund My Crazy 2026',
+          'Smart Street Lighting IoT simulation & sequential breadboard logic circuits',
         ],
       },
     ],
