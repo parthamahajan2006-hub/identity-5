@@ -29,6 +29,7 @@ export interface StudentProfile {
   role: string;
   accentHex: string;
   avatar: string;
+  linkedinUrl?: string;
   shortIntro: string;
   interests: string[];
   skills: string[];
@@ -133,12 +134,13 @@ export const STUDENTS: StudentProfile[] = [
   {
     id: 'member-02',
     code: 'ID-02',
-    name: '[EDIT: Student 02 Name]',
+    name: 'Manmath Sangave',
     role: '[EDIT: Role — e.g., IoT & Smart Environments]',
     accentHex: '#C4F82A',
     avatar: '/assets/placeholder-member-2.svg',
+    linkedinUrl: 'https://www.linkedin.com/in/mreng-manmath-sangave',
     shortIntro:
-      '[EDIT: Short personal introduction for Student 02. Share how you connect physical spaces, sensors, and everyday convenience.]',
+      '[EDIT: Short personal introduction for Manmath Sangave. Share how you connect physical spaces, sensors, and everyday convenience.]',
     interests: [
       '[EDIT: Interest 1 — e.g., Smart Home Tech]',
       '[EDIT: Interest 2 — e.g., Wearables]',

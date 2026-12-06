@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Award, ChevronLeft, ChevronRight, Compass, Cpu, Heart, Sparkles, X } from 'lucide-react';
+import { Award, ChevronLeft, ChevronRight, Compass, Cpu, ExternalLink, Heart, Sparkles, X } from 'lucide-react';
 import { STUDENTS, type StudentProfile } from '../data/siteContent';
 
 interface StudentProfileModalProps {
@@ -122,15 +122,30 @@ export function StudentProfileModal({
             {/* Right column: Details */}
             <div className="space-y-6 md:col-span-7">
               <div>
-                <h2
-                  id="student-modal-title"
-                  className="font-display text-2xl font-bold text-white sm:text-3xl"
-                >
-                  {student.name}
-                </h2>
-                <p className="mt-1 font-mono text-xs" style={{ color: student.accentHex }}>
-                  {student.role}
-                </p>
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <h2
+                      id="student-modal-title"
+                      className="font-display text-2xl font-bold text-white sm:text-3xl"
+                    >
+                      {student.name}
+                    </h2>
+                    <p className="mt-1 font-mono text-xs" style={{ color: student.accentHex }}>
+                      {student.role}
+                    </p>
+                  </div>
+                  {student.linkedinUrl && (
+                    <a
+                      href={student.linkedinUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#38BDF8]/40 bg-[#38BDF8]/10 px-3.5 py-1.5 font-mono text-[11px] text-[#38BDF8] transition-colors hover:bg-[#38BDF8] hover:text-[#050507]"
+                    >
+                      LinkedIn
+                      <ExternalLink className="h-3 w-3" />
+                    </a>
+                  )}
+                </div>
                 <p className="mt-4 text-sm leading-relaxed text-slate-300">{student.shortIntro}</p>
               </div>
 
