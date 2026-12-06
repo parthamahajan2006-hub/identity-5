@@ -59,7 +59,7 @@ export function Footer() {
 
         <div className="mt-8 flex flex-col items-center justify-between gap-4 font-mono text-[11px] text-slate-500 sm:flex-row">
           <span>{SITE_META.brandName} — {SITE_META.tagline}</span>
-          <span>ALL PLACEHOLDER PROFILES EDITABLE IN SRC/DATA/SITECONTENT.TS</span>
+          <span>ZEAL COLLEGE OF ENGINEERING AND RESEARCH, PUNE • ECE DIVISION A</span>
         </div>
       </div>
     </footer>

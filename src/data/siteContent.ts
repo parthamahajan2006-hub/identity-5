@@ -126,7 +126,7 @@ export const STUDENTS: StudentProfile[] = [
         description:
           'An ESP32-based rider safety system integrating helmet-mounted MPU and IR sensors with BLE, live GPS tracking, and an automated SOS Android and web dashboard.',
         techStack: ['Embedded Systems / IoT & Mobile', 'ESP32', 'BLE & GPS', 'Android / Web UI'],
-        image: '/assets/placeholder-project-1.svg',
+        image: '/assets/project-sanrakshan.jpg',
         highlights: [
           'Category: Embedded Systems / IoT & Mobile',
           'Helmet-mounted MPU and IR sensors integrated with ESP32',
@@ -178,7 +178,7 @@ export const STUDENTS: StudentProfile[] = [
         description:
           'An ESP32-based rider safety system integrating helmet-mounted MPU and IR sensors with BLE, live GPS tracking, and an automated SOS Android and web dashboard.',
         techStack: ['ESP32', 'BLE & GPS', 'Android / Web UI'],
-        image: '/assets/placeholder-project-2.svg',
+        image: '/assets/project-sanrakshan.jpg',
         highlights: [
           'Helmet-mounted MPU and IR sensors integrated with ESP32',
           'Live GPS tracking, BLE connectivity, and automated SOS Android/web dashboard',
@@ -228,7 +228,7 @@ export const STUDENTS: StudentProfile[] = [
         description:
           'Developed an advanced PC-controllable automation system named ALTRON, designed to control the entire PC by understanding voice commands and typed instructions to make human-computer interaction smarter and more efficient.',
         techStack: ['Python', 'AI', 'Voice Recognition', 'PC Automation', 'Software Development'],
-        image: '/assets/placeholder-project-3.svg',
+        image: '/assets/project-altron.jpg',
         highlights: [
           'Category: AI | PC Automation | Software Development',
           'Controls computer operations via voice commands and typed user instructions',
@@ -276,7 +276,7 @@ export const STUDENTS: StudentProfile[] = [
         description:
           'Developed a College Resource Sharing Hub website to help students borrow, buy, sell, and rent academic and electronic products.',
         techStack: ['Web Development', 'Python', 'Student Marketplace'],
-        image: '/assets/placeholder-project-4.svg',
+        image: '/assets/project-campus-hub.jpg',
         highlights: [
           'Enables students to borrow, buy, sell, and rent academic and electronic products',
           'Built to improve campus resource accessibility and peer sharing',
@@ -330,7 +330,7 @@ export const STUDENTS: StudentProfile[] = [
         description:
           'Built and simulated in Proteus using an 8-step half-stepping stepper motor, ULN2003A driver, LEDs, and audio/buzzer alert system, along with an individual case study report.',
         techStack: ['8051 Microcontroller', 'Embedded C', 'Proteus', 'ULN2003A'],
-        image: '/assets/placeholder-project-5.svg',
+        image: '/assets/project-railway-8051.jpg',
         highlights: [
           '8-step half-stepping stepper motor control with ULN2003A driver',
           'Integrated LEDs, buzzer alert system, and documented case study report',
@@ -344,7 +344,7 @@ export const STUDENTS: StudentProfile[] = [
         description:
           'Implemented "Cross Me" using stack and queue data structures in C (GitHub-hosted), plus a Binary Search Tree Student Record Management System with algorithm, pseudocode, and academic poster.',
         techStack: ['C Programming', 'Stacks & Queues', 'Binary Search Tree', 'GitHub'],
-        image: '/assets/placeholder-project-5.svg',
+        image: '/assets/project-dsa-iot.jpg',
         highlights: [
           'Stack & Queue implementation for DSA Activity 4 ("Cross Me" Game)',
           'Binary Search Tree algorithm, pseudocode, and poster for DSA Activity 5',
@@ -358,7 +358,7 @@ export const STUDENTS: StudentProfile[] = [
         description:
           'Urban healthcare infrastructure concept ("Fund My Crazy 2026"), IoT smart street lighting simulation, sequential logic breadboard circuits, and GUARDIAN IoT-based smart helmet safety concept.',
         techStack: ['IoT Simulation', 'Digital Logic ICs', 'Cirkit Designer', 'Breadboard'],
-        image: '/assets/placeholder-project-5.svg',
+        image: '/assets/project-dsa-iot.jpg',
         highlights: [
           'Autonomous Neighborhood Health Pod concept for Fund My Crazy 2026',
           'Smart Street Lighting IoT simulation & sequential breadboard logic circuits',
@@ -372,55 +372,55 @@ export const LIFESTYLE_ITEMS: LifestyleItem[] = [
   {
     id: 'life-1',
     category: 'Photography',
-    title: '[EDIT: Golden Hour & Urban Geometry]',
-    memberCode: 'ID-01 & ID-04',
-    caption: '[EDIT: Replace with your team photography notes or actual camera shots.]',
-    image: '/assets/placeholder-life-1.svg',
+    title: 'Framing Everyday Stories & Visuals',
+    memberCode: 'ID-04 • PRAJWAL',
+    caption: 'Capturing campus moments, composition, and light beyond the code editor.',
+    image: '/assets/life-photography.svg',
     span: 'tall',
   },
   {
     id: 'life-2',
     category: 'Music',
-    title: '[EDIT: Late-Night Study Playlists & Beats]',
-    memberCode: 'ID-04',
-    caption: '[EDIT: Soundtracks that fuel our coding and design sessions.]',
-    image: '/assets/placeholder-life-2.svg',
+    title: 'Soundtracks for Deep Focus & Late-Night Builds',
+    memberCode: 'ID-04 • PRAJWAL',
+    caption: 'Music playlists that keep energy high during circuit simulations and web sprints.',
+    image: '/assets/life-music.svg',
     span: 'wide',
   },
   {
     id: 'life-3',
     category: 'Sports',
-    title: '[EDIT: Campus Courts & Morning Runs]',
-    memberCode: 'ID-02 & ID-05',
-    caption: '[EDIT: Staying active offline to stay sharp online.]',
-    image: '/assets/placeholder-life-3.svg',
+    title: 'Track Sprints, Skating & Outdoor Games',
+    memberCode: 'ID-01 • ID-03 • ID-05',
+    caption: '1st place running, 3rd place skating, and team sports that build discipline.',
+    image: '/assets/life-sports.svg',
     span: 'square',
   },
   {
     id: 'life-4',
     category: 'Gaming',
-    title: '[EDIT: Co-Op Strategy & Digital Worlds]',
-    memberCode: 'ID-02 & ID-05',
-    caption: '[EDIT: Where teamwork, reflexes, and storytelling intersect.]',
-    image: '/assets/placeholder-life-4.svg',
+    title: 'Competitive Gaming & Snooker Strategy',
+    memberCode: 'ID-01 • ID-03 • ID-04 • ID-05',
+    caption: 'Sharp reflexes, tactical thinking, and friendly campus matches.',
+    image: '/assets/life-gaming.svg',
     span: 'square',
   },
   {
     id: 'life-5',
     category: 'Reading',
-    title: '[EDIT: Design Essays, Sci-Fi & Tech]',
-    memberCode: 'ID-03',
-    caption: '[EDIT: Books and articles shaping how we think about the future.]',
-    image: '/assets/placeholder-life-5.svg',
+    title: 'Books, Semiconductors & Emerging Tech Ideas',
+    memberCode: 'ID-01 • ID-05',
+    caption: 'Exploring VLSI, AI agents, and essays on innovation, culture, and leadership.',
+    image: '/assets/life-reading.svg',
     span: 'wide',
   },
   {
     id: 'life-6',
     category: 'Creativity',
-    title: '[EDIT: Sketchbooks & Analog Ideas]',
-    memberCode: 'ALL 5',
-    caption: '[EDIT: Every digital project starts as ink on paper.]',
-    image: '/assets/placeholder-life-6.svg',
+    title: 'Hackathons, Poster Design & Tech Quizzes',
+    memberCode: 'ALL 5 • ZCOER',
+    caption: 'SIH challenges, MindSpark contests, digital posters, and hands-on prototyping.',
+    image: '/assets/life-hackathons.svg',
     span: 'square',
   },
 ];
