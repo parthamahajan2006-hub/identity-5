@@ -369,12 +369,12 @@ export const STUDENTS: StudentProfile[] = [
   {
     id: 'member-06',
     code: 'ID-06',
-    name: 'Pranav Kurle',
+    name: 'Pranav Kurule',
     role: 'Cloud, IoT & Embedded Systems Explorer',
     accentHex: '#F59E0B',
     avatar: '/assets/student-6.jpg',
     shortIntro:
-      'I am Pranav Kurle, an Electronics and Computer Engineering student with a strong interest in cloud-connected IoT systems, embedded electronics, and modern web development. I enjoy turning practical campus and community problems into clean, reliable digital prototypes.',
+      'I am Pranav Kurule, an Electronics and Computer Engineering student with a strong interest in cloud-connected IoT systems, embedded electronics, and modern web development. I enjoy turning practical campus and community problems into clean, reliable digital prototypes.',
     interests: [
       'Cloud-Connected IoT Architectures',
       'Embedded Microcontrollers & Sensor Networks',
