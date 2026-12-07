@@ -1,8 +1,8 @@
 /**
  * ============================================================================
- * IDENTITY 5.0 — CENTRALIZED CONTENT CONFIGURATION
+ * IDENTITY 6.0 — CENTRALIZED CONTENT CONFIGURATION
  * ============================================================================
- * Edit this single file to update all 5 student profiles, projects, hobbies,
+ * Edit this single file to update all 6 student profiles, projects, hobbies,
  * ambitions, and academic metadata across the entire website.
  *
  * Replace any "[EDIT ...]" placeholder with your actual team information.
@@ -64,10 +64,10 @@ export interface TechTopicContent {
 }
 
 export const SITE_META = {
-  brandName: 'IDENTITY 5.0',
+  brandName: 'IDENTITY 6.0',
   projectTitle: 'MY DIGITAL PRESENCE',
   tagline: 'THE HUMAN BEHIND THE DIGITAL WORLD.',
-  subTagline: 'Five identities. Infinite possibilities.',
+  subTagline: 'Six identities. Infinite possibilities.',
   heroHeading: 'WE EXIST IN TWO WORLDS.',
   heroSubheading:
     'One is the world we live in. The other is the digital world we create.',
@@ -77,7 +77,7 @@ export const SITE_META = {
     course: 'Electronics and Communication Engineering (ECE) — Division A',
     institution: 'Zeal College of Engineering and Research, Pune',
     semester: 'Academic Year 2026–27',
-    teamLabel: 'Created by a team of five students.',
+    teamLabel: 'Created by a team of six students.',
   },
 };
 
@@ -366,6 +366,56 @@ export const STUDENTS: StudentProfile[] = [
       },
     ],
   },
+  {
+    id: 'member-06',
+    code: 'ID-06',
+    name: 'Pranav Kurle',
+    role: 'Cloud, IoT & Embedded Systems Explorer',
+    accentHex: '#F59E0B',
+    avatar: '/assets/student-6.jpg',
+    shortIntro:
+      'I am Pranav Kurle, an Electronics and Computer Engineering student with a strong interest in cloud-connected IoT systems, embedded electronics, and modern web development. I enjoy turning practical campus and community problems into clean, reliable digital prototypes.',
+    interests: [
+      'Cloud-Connected IoT Architectures',
+      'Embedded Microcontrollers & Sensor Networks',
+      'Full-Stack Web Interfaces & UI Design',
+    ],
+    skills: [
+      'HTML, CSS, JavaScript & React Basics',
+      'Microcontroller Interfacing & Circuit Testing',
+      'Cloud Sync & Collaborative Workflows',
+      'Analytical Problem-Solving & Documentation',
+    ],
+    hobbies: [
+      'Cricket & Outdoor Fitness',
+      'Tech Podcasts & Hardware Teardowns',
+      'Strategic Mobile & PC Gaming',
+    ],
+    achievements: [
+      'Collaborated on group engineering prototypes and interactive web presentations at Zeal College of Engineering and Research, Pune.',
+      'Completed hands-on coursework in digital electronics, C programming, and cloud-based team collaboration.',
+    ],
+    ambition:
+      'To build scalable cloud-and-IoT solutions that make campus infrastructure, energy usage, and everyday student workflows smarter and more sustainable.',
+    digitalHabit:
+      'Organizes engineering notes in cloud workspaces and experiments daily with web layouts and microcontroller simulations.',
+    projects: [
+      {
+        id: 'proj-06-a',
+        title: 'Smart Campus Energy & Lab Monitor',
+        category: 'Technical',
+        status: 'Academic Demo',
+        description:
+          'An IoT-and-cloud concept designed to monitor classroom lighting, fan usage, and lab equipment status through a live web dashboard to reduce unnecessary power consumption.',
+        techStack: ['IoT Sensors', 'Cloud Dashboard', 'Web UI', 'Embedded Logic'],
+        image: '/assets/project-dsa-iot.jpg',
+        highlights: [
+          'Tracks simulated room occupancy and power usage in real time',
+          'Demonstrates how IoT sensors and cloud analytics improve campus sustainability',
+        ],
+      },
+    ],
+  },
 ];
 
 export const LIFESTYLE_ITEMS: LifestyleItem[] = [
@@ -526,7 +576,7 @@ export const FOOTPRINT_CHAIN = [
     id: 'personality',
     step: '01',
     label: 'PERSONALITY',
-    detail: 'Curiosity, empathy, and individual perspectives from five unique students.',
+    detail: 'Curiosity, empathy, and individual perspectives from six unique students.',
   },
   {
     id: 'interests',

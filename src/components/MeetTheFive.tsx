@@ -8,7 +8,7 @@ interface MeetTheFiveProps {
 
 export function MeetTheFive({ onSelectStudent }: MeetTheFiveProps) {
   return (
-    <section id="meet-the-five" className="border-b border-white/[0.08] py-20 sm:py-28">
+    <section id="meet-the-six" className="border-b border-white/[0.08] py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
@@ -16,16 +16,16 @@ export function MeetTheFive({ onSelectStudent }: MeetTheFiveProps) {
               SECTION 03 // COLLECTIVE PROFILES
             </p>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
-              MEET THE FIVE
+              MEET THE SIX
             </h2>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-slate-400">
-            Five distinct human perspectives behind one connected digital presence. Select any
+            Six distinct human perspectives behind one connected digital presence. Select any
             member to open their full interactive profile, skills, hobbies, and projects.
           </p>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {STUDENTS.map((student, idx) => (
             <motion.article
               key={student.id}

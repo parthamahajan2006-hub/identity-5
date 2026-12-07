@@ -91,7 +91,7 @@ export function CinematicIntro({ onEnter }: CinematicIntroProps) {
       </div>
 
       <div className="absolute bottom-8 left-0 right-0 text-center font-mono text-[11px] tracking-[0.2em] text-slate-500 uppercase">
-        FIVE STUDENTS • CLOUD • IOT • AI
+        SIX STUDENTS • CLOUD • IOT • AI
       </div>
     </motion.section>
   );

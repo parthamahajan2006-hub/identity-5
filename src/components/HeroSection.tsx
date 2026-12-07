@@ -66,10 +66,10 @@ export function HeroSection({ onSelectStudent }: HeroSectionProps) {
             className="mt-9 flex flex-wrap items-center gap-4"
           >
             <a
-              href="#meet-the-five"
+              href="#meet-the-six"
               className="inline-flex items-center gap-2.5 rounded-full bg-[#2563EB] px-6 py-3.5 font-mono text-xs font-semibold tracking-[0.16em] text-white uppercase transition-all hover:bg-[#38BDF8] hover:text-[#050507]"
             >
-              Meet The Five
+              Meet The Six
               <Layers className="h-4 w-4" />
             </a>
             <a
@@ -102,16 +102,16 @@ export function HeroSection({ onSelectStudent }: HeroSectionProps) {
           >
             <div className="flex items-center justify-between font-mono text-[11px] tracking-[0.18em] text-slate-400 uppercase">
               <span>COLLECTIVE NODE MAP</span>
-              <span className="text-[#C4F82A]">5 IDENTITIES ONLINE</span>
+              <span className="text-[#C4F82A]">{STUDENTS.length} IDENTITIES ONLINE</span>
             </div>
 
-            {/* Abstract Orbital SVG + 5 interactive nodes */}
+            {/* Abstract Orbital SVG + 6 interactive nodes */}
             <div className="relative mt-4 flex h-[calc(100%-2.5rem)] items-center justify-center">
               <svg
                 viewBox="0 0 360 360"
                 className="h-full w-full"
                 role="img"
-                aria-label="Five-member identity network visualization"
+                aria-label="Six-member identity network visualization"
               >
                 <circle
                   cx="180"
@@ -129,7 +129,7 @@ export function HeroSection({ onSelectStudent }: HeroSectionProps) {
                   stroke="rgba(56,189,248,0.22)"
                 />
                 {STUDENTS.map((student, idx) => {
-                  const angle = ((idx * 72 - 90) * Math.PI) / 180;
+                  const angle = ((idx * (360 / STUDENTS.length) - 90) * Math.PI) / 180;
                   const x = 180 + Math.cos(angle) * 124;
                   const y = 180 + Math.sin(angle) * 124;
                   return (
@@ -152,15 +152,15 @@ export function HeroSection({ onSelectStudent }: HeroSectionProps) {
 
               {/* Center core */}
               <div className="pointer-events-none absolute left-1/2 top-1/2 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-[#38BDF8]/40 bg-[#050507]/90 text-center shadow-[0_0_40px_rgba(37,99,235,0.25)]">
-                <span className="font-display text-lg font-bold text-white">5.0</span>
+                <span className="font-display text-lg font-bold text-white">6.0</span>
                 <span className="font-mono text-[9px] tracking-[0.16em] text-slate-400 uppercase">
                   CORE
                 </span>
               </div>
 
-              {/* 5 clickable member nodes */}
+              {/* 6 clickable member nodes */}
               {STUDENTS.map((student, idx) => {
-                const angle = ((idx * 72 - 90) * Math.PI) / 180;
+                const angle = ((idx * (360 / STUDENTS.length) - 90) * Math.PI) / 180;
                 const leftPct = 50 + Math.cos(angle) * 34;
                 const topPct = 50 + Math.sin(angle) * 34;
                 const isHovered = hoveredId === student.id;

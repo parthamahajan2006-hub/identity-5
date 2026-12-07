@@ -197,7 +197,7 @@ function CloudInteractiveDemo() {
     {
       id: 'laptop' as const,
       title: '1. Create on Laptop',
-      detail: 'Drafting "IDENTITY 5.0 Presentation.slides" at your desk.',
+      detail: 'Drafting "IDENTITY 6.0 Presentation.slides" at your desk.',
       icon: Laptop,
     },
     {
@@ -215,7 +215,7 @@ function CloudInteractiveDemo() {
     {
       id: 'collab' as const,
       title: '4. Team Collaboration',
-      detail: 'All 5 group members review and comment in real time.',
+      detail: 'All 6 group members review and comment in real time.',
       icon: Users,
     },
   ];

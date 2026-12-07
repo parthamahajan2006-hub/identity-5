@@ -2,7 +2,7 @@ import { SITE_META } from '../data/siteContent';
 
 const FOOTER_LINKS = [
   { label: 'Overview', href: '#hero' },
-  { label: 'Meet The Five', href: '#meet-the-five' },
+  { label: 'Meet The Six', href: '#meet-the-six' },
   { label: 'Portfolios', href: '#portfolios' },
   { label: 'Beyond Screen', href: '#beyond-screen' },
   { label: 'Cloud • IoT • AI', href: '#tech-in-life' },

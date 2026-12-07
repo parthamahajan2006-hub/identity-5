@@ -5,7 +5,7 @@ import { SITE_META } from '../data/siteContent';
 
 const NAV_LINKS = [
   { label: 'Overview', href: '#hero' },
-  { label: 'The Five', href: '#meet-the-five' },
+  { label: 'The Six', href: '#meet-the-six' },
   { label: 'Portfolios', href: '#portfolios' },
   { label: 'Beyond Screen', href: '#beyond-screen' },
   { label: 'Tech & Life', href: '#tech-in-life' },
@@ -28,7 +28,7 @@ export function Navbar({ onReplayIntro }: NavbarProps) {
           className="flex items-center gap-3 text-white transition-opacity hover:opacity-85"
         >
           <span className="flex h-7 w-7 items-center justify-center rounded-sm border border-[#38BDF8]/50 bg-[#2563EB]/20 font-mono text-xs font-bold text-[#C4F82A]">
-            5.0
+            6.0
           </span>
           <span className="font-display text-sm font-bold tracking-wider sm:text-base">
             {SITE_META.brandName}
